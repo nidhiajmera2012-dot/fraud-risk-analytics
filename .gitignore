@@ -1,4 +1,4 @@
-"data/raw/" 
-".venv/" 
+data/raw/
+.venv/
 data/processed/
 models/
