@@ -1,4 +1,0 @@
-- Dataset: 284,807 rows, 31 columns
-- Fraud: 492 rows (0.173%) - highly imbalanced
-- Missing values: 0
-- Duplicates found: 1,081 (to be removed on Day 2)
