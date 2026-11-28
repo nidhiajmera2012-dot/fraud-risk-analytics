@@ -1,2 +1,4 @@
 "data/raw/" 
 ".venv/" 
+data/processed/
+models/
