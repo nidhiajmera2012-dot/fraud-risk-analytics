@@ -63,7 +63,7 @@ score about 99.8%.
 Precision is the share of flagged transactions that are really fraud. Recall is the share of all fraud that is
 caught. FPR is the share of legitimate transactions wrongly flagged.
 
-## 5. My observations 
+## 5. My observations (write these yourself)
 
 - TODO: what happens to recall and false positives as the threshold goes from 0.3 to 0.7?
 - TODO: which hours or segments looked riskiest, and what do you think it means?
